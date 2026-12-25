@@ -1,0 +1,10 @@
+{
+  "buildCommand": "cd luxe-luxury-restaurant-main && npm install && npm run build",
+  "outputDirectory": "luxe-luxury-restaurant-main/dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/"
+    }
+  ]
+}

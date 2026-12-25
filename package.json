@@ -1,0 +1,9 @@
+{
+  "name": "luxe-restaurant-root",
+  "private": true,
+  "scripts": {
+    "build": "cd luxe-luxury-restaurant-main && npm run build",
+    "dev": "cd luxe-luxury-restaurant-main && npm run dev",
+    "preview": "cd luxe-luxury-restaurant-main && npm run preview"
+  }
+}
